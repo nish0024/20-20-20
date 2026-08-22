@@ -1,0 +1,13 @@
+{
+  "name": "eye-break-app",
+  "version": "1.0.0",
+  "description": "20/20/20 Eye Break Enforcement App with Gamified Forest & Streak Tracker",
+  "scripts": {
+    "dev:server": "node --watch server/index.js",
+    "dev:client": "node client/node_modules/vite/bin/vite.js client --port 5173",
+    "start": "node server/index.js"
+  },
+  "keywords": ["20-20-20", "eye-health", "retina", "myopia", "pomodoro", "mern"],
+  "author": "",
+  "license": "MIT"
+}
